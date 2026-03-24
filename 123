@@ -1,0 +1,43 @@
+Privacy Policy
+Last Updated: March 25, 2026
+
+Welcome to BABT PLAY. Your child’s privacy is our top priority. This Privacy Policy explains how we handle data within the application.
+
+1. Minimalist Data Collection
+We believe in "Privacy by Design."
+
+No Personal Information: We do not collect, request, or store names, email addresses, phone numbers, or physical locations.
+
+No Accounts: Users do not need to create an account to use the app.
+
+No Third-Party Tracking: We do not use cookies or third-party tracking pixels to follow your behavior across the web.
+
+2. Local Data Storage
+The app features a Parent Dashboard that shows progress charts.
+
+How it works: Test scores (e.g., 80%, 100%) are saved directly on your device using localStorage.
+
+Data Control: This data never leaves your device. It is not uploaded to a server or shared with us.
+
+Deletion: If you clear your browser cache or delete the app's site data, all progress history will be permanently erased.
+
+3. Use of Device Features
+Speech Synthesis: The app uses your browser’s built-in Text-to-Speech (TTS) engine to read letters and numbers aloud. This processing happens locally on your device.
+
+Responsive Design: The app uses standard CSS/JavaScript to ensure the game fits your screen size for a better user experience.
+
+4. Third-Party Services
+Our app uses a few "Content Delivery Networks" (CDNs) to load visual styles and icons:
+
+Tailwind CSS & FontAwesome: These are used to provide the app’s colorful design and icons. These services may log basic technical info (like your IP address) to deliver the files to your browser, but they do not interact with the game data.
+
+5. No Advertising
+BABY PLAY is 100% ad-free. We do not display third-party advertisements, ensuring a safe and focused learning environment for your child.
+
+6. Changes to This Policy
+We may update this policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date.
+
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact:
+thakuranukalp74@gmail.com
+
